@@ -6,13 +6,13 @@ default_backend = "cloud"
 file = "anchor.txt"
 
 [cloud]
-provider = "gpt-image-2.5-sunburst"                  # ⬆ 2026-09-16 từ gpt-image-2
+provider = "nano-banana-3"                           # ⬆ 2026-12-19 từ gpt-image-2.5-sunburst (Hải, theo bakeoff cùng ngày)
 size = "1024x1536"                                   # mặc định: nền dọc cho poster 4:5; cover dùng --size 1536x1024
 quality = "explore"                                  # RUNG Ý ĐỊNH (explore|review|final), KHÔNG phải tier của hãng:
                                                      # explore để dò, `final` chỉ cho bản chốt. Provider tự dịch sang
-                                                     # thang của nó, cùng mức token mỗi rung → đổi `provider` ở trên
-                                                     # đổi chất lượng chứ không đổi hoá đơn. Đừng ghi tier thô ở đây:
-                                                     # gpt-image-2.5 đã dời cả thang xuống một bậc, `quality = "high"`
-                                                     # sẽ âm thầm mất 4× ngân sách token.
+                                                     # thang của nó: nano-banana-3 là độ phân giải 1K → 2K → 4K
+                                                     # (explore đo được 0,04-0,06 USD/ảnh), GPT Image là tier chất lượng.
+                                                     # Rung cùng ý định giữa các hãng, KHÔNG cùng giá: đọc chi phí đo
+                                                     # trong bakeoff trước khi đổi `provider`. Đừng ghi tier thô ở đây.
 dest_raw = "shared/design-system/backgrounds/raw"    # candidates (gitignored)
 dest_final = "shared/design-system/backgrounds/final" # bản chọn — commit, tái dùng giữa các event
